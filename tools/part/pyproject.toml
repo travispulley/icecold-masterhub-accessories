@@ -1,0 +1,27 @@
+[project]
+name = "part-tools"
+version = "0.1.0"
+description = "Export a build123d Part (millimetres) to STEP, 3MF and GLB, read each file back and check it."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "build123d==0.13.0",
+    "numpy",
+    "trimesh",
+    "matplotlib",
+    "scipy",  # trimesh counts a mesh's bodies with it
+    "pytest",
+    "hub",
+]
+
+[project.scripts]
+part = "part_tools.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/part_tools"]
+
+[tool.uv.sources]
+hub = { path = "../../hub", editable = true }

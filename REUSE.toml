@@ -1,0 +1,16 @@
+version = 1
+
+# Which licence each part of this repo is under. The designs, the Measurements and the words about them are hardware
+# design files; the tooling under tools/ is general software. The later entry wins where both name a path.
+
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Travis Pulley"
+SPDX-License-Identifier = "CERN-OHL-W-2.0"
+
+[[annotations]]
+path = ["tools/part/**", "tools/gltf/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Travis Pulley"
+SPDX-License-Identifier = "MPL-2.0"

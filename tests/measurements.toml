@@ -1,0 +1,18 @@
+# The tests' own Measurements. Every test runs on this table, not on hub/src/hub/measurements.toml (conftest.py at
+# the repo root loads it), so recording a real Measurement changes no test's expectation. The values are the ones the
+# tests are written for, and none is determined, so a Part built in a test is a Draft on every Measurement it reads.
+# It names every Measurement the packaged table does, in the same order (hub/tests/test_measurements.py checks it).
+
+cell = { value = 31.0, determined = false, basis = "the tests' own", how = "nothing to take: the tests' own value" }
+base_thickness = { value = 12.0, determined = false, basis = "the tests' own", how = "nothing to take" }
+base_edge_radius = { value = 2.0, determined = false, basis = "the tests' own", how = "nothing to take" }
+base_foot_height = { value = 1.5, determined = false, basis = "the tests' own", how = "nothing to take" }
+base_foot_inset = { value = 25.0, determined = false, basis = "the tests' own", how = "nothing to take" }
+peg_diameter = { value = 6.0, determined = false, basis = "the tests' own", how = "nothing to take" }
+peg_height = { value = 2.5, determined = false, basis = "the tests' own", how = "nothing to take" }
+peg_taper = { value = 0.3, determined = false, basis = "the tests' own", how = "nothing to take" }
+peg_parity = { value = 0, determined = false, basis = "the tests' own", how = "nothing to take" }
+pad_inset = { value = 5.2, determined = false, basis = "the tests' own", how = "nothing to take" }
+module_thickness = { value = 15.0, determined = false, basis = "the tests' own", how = "nothing to take" }
+socket_width = { value = 6.3, determined = false, basis = "the tests' own", how = "nothing to take" }
+socket_depth = { value = 3.0, determined = false, basis = "the tests' own", how = "nothing to take" }

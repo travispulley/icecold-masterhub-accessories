@@ -1,0 +1,84 @@
+# One table per Measurement. A Measurement that is not determined (determined = false)
+# must say how to take it. Lengths in millimetres.
+
+[cell]
+value = 31.65
+determined = false
+basis = "three flattened photographs (31.65, 31.67, 31.69), OpenMasterHUB's calipers (31.65) and the spec sheet's 190 x 126.5 face (31.67, 31.63) agree; a ruler reading of 2.5 in between pegs two cells apart would give 31.75, and is not yet settled by calipers on the face"
+how = "Note two numbers. With calipers, measure the Base's face across its short side and along its long side. (A cell is the short side over 4, and should equal the long side over 6.)"
+
+[base_thickness]
+value = 13.2
+determined = false
+basis = "calipers, 2026-12-12: 13.2 assembled, and 11.7 + 1.4 = 13.1 from the opened shell; to be taken again once the Base is back together"
+how = "Note one number. Calipers across the Base's edge, face to underside, away from any foot."
+
+[base_edge_radius]
+value = 2.0
+determined = false
+basis = "drawn for the eye"
+how = "Note the shape in a word (square, rounded, chamfered, lipped) and one number: how far the rounding or chamfer reaches in from the edge."
+note = "the edge's shape decides whether this number means anything, so write the shape in this note when you take it. Until then the Wing and the Clip are drawn against a square edge"
+
+[base_foot_height]
+value = 1.5
+determined = false
+basis = "drawn for the eye"
+how = "Note one number. Lay the Base on a flat table and measure the gap under its edge with feeler stock or a stack of paper of known thickness."
+
+[base_foot_inset]
+value = 25.0
+determined = false
+basis = "drawn for the eye"
+how = "Note one number. Turn the Base over and measure the shortest distance from any edge in to a foot, or to anything else that stands down from its underside."
+note = "a Wing's tongue, under the Base, stops short of this"
+
+[peg_diameter]
+value = 3.5
+determined = false
+basis = "OpenMasterHUB's calipers, 2026-12-11: a dome 3.5 across; a first reading here was about 1/8 in (3.2), 2026-12-12"
+how = "Note the peg's shape in a word, then one number: calipers across a peg at its foot."
+note = "round: a dome, one in every other cell, at the cell's middle"
+
+[peg_height]
+value = 1.85
+determined = false
+basis = "OpenMasterHUB's calipers, 2026-12-11: 1.85; a first reading here was between 1.6 and 2, 2026-12-12"
+how = "Note one number. Caliper depth rod from a peg's top to the face."
+
+[peg_taper]
+value = 0.3
+determined = false
+basis = "drawn for the eye"
+how = "Note one number. Calipers across the same peg at its top; the taper is the foot's width less this."
+
+[peg_parity]
+value = 0
+determined = true
+basis = "flattened photograph of the top plate, 2026-12-12, matched to the pad table: a peg in the top left cell"
+how = "Note yes or no. Holding the Base with VERTICAL the right way up, is there a peg in the top left cell? (yes is 0, no is 1)"
+note = "which cells hold pegs: a cell does when (column + row) % 2 equals this"
+
+[pad_inset]
+value = 6.1
+determined = true
+basis = "flattened photograph of the top plate, 2026-12-12: fifteen pads, 5.9 to 6.4 (a quarter inch is 6.35)"
+how = "Note one number. From the middle of a pad's four contacts to the nearest cell edge, by ruler photograph."
+
+[module_thickness]
+value = 15.13
+determined = true
+basis = "calipers, 2026-12-12 (a second reading gave 15.4)"
+how = "Note one number. Calipers across a Key module's edge, underside to top, not over a Key."
+
+[socket_width]
+value = 3.55
+determined = false
+basis = "OpenMasterHUB's calipers, 2026-12-11: a round dimple 3.55 across in every cell; a rough ruler photograph here gave 4.2 to 5 at the mouth, 2026-12-12"
+how = "Note one number. Under any Module, calipers across a hole that a peg enters, at its mouth."
+
+[socket_depth]
+value = 2.3
+determined = false
+basis = "OpenMasterHUB's calipers, 2026-12-11: 2.3; not yet taken here"
+how = "Note one number. Under any Module, a caliper depth rod into a hole that a peg enters, down to its floor."

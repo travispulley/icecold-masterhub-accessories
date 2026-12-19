@@ -1,0 +1,21 @@
+# Glossary
+
+- **Accessory**: a thing a person makes to use with a MasterHub. Not a Module: Cooler Master makes those.
+- **Part**: one piece of an Accessory, made in one go: one print, one cut. One build123d source.
+- **Measurement**: one dimension of the real MasterHub, with how it is known.
+- **not determined**: said of a Measurement nobody has taken. It has a value to draw with, and nothing cut from it is known to fit. _Avoid_: unknown, TBD, placeholder.
+- **Draft**: said of a Part, and of every file built from it, that rests on a Measurement that is not determined.
+- **Wing**: an Accessory that continues the Base's face beyond one of its edges.
+- **Section**: one Part of a Wing. A Wing longer than a print bed is several Sections joined.
+- **Clip**: a printed Part that holds an Accessory to the Base, or a Module to an Accessory. The Clip drawn so far (`parts/clip.py`) ties itself to a Wing and does not yet hold it to the Base.
+- **Coupon**: a small Part printed only to try a fit (a peg in a socket, a Clip on an edge) at several clearances.
+- **MasterHub**: one Cooler Master modular controller: one Base and the Modules snapped onto it.
+- **Base**: the hub unit every Module snaps onto. Carries the USB-C ports. Each MasterHub has one.
+- **Module**: a snap-on unit. Five kinds: the Key module, Fader module, Knob module, Dial module and Roller module.
+- **Pad**: one of the sets of contacts on a Base's face that a Module connects through. Each is one USB port of the Base.
+- **Cell**: one square of the 4 by 6 grid on a Base's face.
+- **Key module**: a Module with 15 Keys, each over a Screen.
+- **Fader module**: a Module with 5 Faders and Lighting in each track.
+- **Knob module**: a Module with 3 Knobs and Lighting. It has no Screen.
+- **Dial module**: a Module with one Dial and a round Screen.
+- **Roller module**: a Module with 2 rollers.

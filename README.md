@@ -149,7 +149,8 @@ are in [`LICENSES/`](LICENSES/).
 | The Parts, the Measurements, and the docs about them | `parts/`, `hub/`, `docs/`, `tests/`, and the rest | [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt) |
 | The tooling that builds and checks a Part | `tools/part/`, `tools/gltf/` | [MPL-2.0](LICENSES/MPL-2.0.txt) |
 
-- **CERN-OHL-W-2.0** is a licence for hardware designs. Make, sell and change these Parts freely. If you pass on a
+- **CERN-OHL-W-2.0** is a licence for hardware designs. Make, sell and change these Parts freely, and tell whoever gets one where its
+  design files are (the source location below). If you pass on a
   changed design, or things made from it, share the changed design files under the same licence. What you design
   around a Part stays yours.
 - **MPL-2.0** is its like for software: if you pass on a changed version of a tooling file, share that file's changes.

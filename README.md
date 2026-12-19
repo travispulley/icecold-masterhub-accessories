@@ -155,6 +155,6 @@ are in [`LICENSES/`](LICENSES/).
   around a Part stays yours.
 - **MPL-2.0** is its like for software: if you pass on a changed version of a tooling file, share that file's changes.
 
-Source location: <https://github.com/travispulley/masterhub-accessories>
+Source location: <https://github.com/travispulley/icecold-masterhub-accessories>
 
 To contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).

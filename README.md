@@ -1,9 +1,9 @@
 # Ice Cold MasterHub accessories
 
-Printable accessories you make yourself for Cooler Master's MasterHub: pieces that continue the Base's face, clips,
-and the test pieces (Coupons) used to settle how they fit.
+Ice Cold's printable accessories for Cooler Master's MasterHub, which you make yourself: pieces that continue the
+Base's face, clips, and the test pieces (Coupons) used to settle how they fit.
 
-This is an unofficial project. It is not made, endorsed or supported by Cooler Master, and it contains no vendor
+Ice Cold is an unofficial project. It is not made, endorsed or supported by Cooler Master, and it contains no vendor
 logo, artwork or CAD. Every Part is drawn from the Measurements in `docs/measurements.md`, never from a vendor's
 files. A Measurement nobody has taken yet is a value read from a photograph or drawn for the eye, and a Part that
 reads one is a Draft: `docs/measurements.md` lists those still owed.

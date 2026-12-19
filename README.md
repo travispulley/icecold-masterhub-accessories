@@ -10,6 +10,19 @@ logo, artwork or CAD. Every Part is drawn from the Measurements in `docs/measure
 files. A Measurement nobody has taken yet is a value read from a photograph or drawn for the eye, and a Part that
 reads one is a Draft: `docs/measurements.md` lists those still owed.
 
+**Experimental, and a work in progress:** see [Draft](#draft) below for what that means for a Part. **Your help is very
+much appreciated.** Contributions, feedback and testing all are:
+
+- **Print a Coupon and say how it fitted**, or [record a Measurement](#record-a-measurement) from your own MasterHub:
+  each one takes a Part out of Draft for everybody.
+- **Tell what you found or what you would like**: in [Discussions](https://github.com/travispulley/icecold-masterhub/discussions) or in
+  an issue here.
+- **Send a Part, a Board, or a change**: [CONTRIBUTING.md](CONTRIBUTING.md) says how.
+- **Please share it.** If you know someone with a MasterHub, or a place where its owners talk, pass this on: a star, a
+  post or a link is how it finds the people it is for.
+
+The tooling is developed on Linux first. Windows and macOS support are possible, and will come after it.
+
 ## Draft
 
 A Part is a Draft while it rests on a Measurement that is not determined: a dimension known only from a photograph

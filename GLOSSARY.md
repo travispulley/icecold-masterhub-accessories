@@ -1,7 +1,8 @@
 # Glossary
 
-- **Accessory**: a thing a person makes to use with a MasterHub. Not a Module: Cooler Master makes those.
-- **Part**: one piece of an Accessory, made in one go: one print, one cut. One build123d source.
+- **Accessory**: a thing a person makes to use with a MasterHub: printed, electronic or both. It may snap onto a Pad as a Module does. Not a Module: Cooler Master makes those.
+- **Part**: one printed or cut piece of an Accessory, made in one go: one print, one cut. One build123d source.
+- **Board**: one circuit board of an Accessory, with its schematic and layout. None is drawn yet.
 - **Measurement**: one dimension of the real MasterHub, with how it is known.
 - **not determined**: said of a Measurement nobody has taken. It has a value to draw with, and nothing cut from it is known to fit. _Avoid_: unknown, TBD, placeholder.
 - **Draft**: said of a Part, and of every file built from it, that rests on a Measurement that is not determined.

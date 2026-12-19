@@ -1,7 +1,8 @@
 # Contributing
 
 Thanks for helping. The README's [Contribute a Part](README.md#contribute-a-part) says what a Part is and what comes
-with one; [AGENTS.md](AGENTS.md) holds the conventions and [GLOSSARY.md](GLOSSARY.md) the words.
+with one, and [Contribute a Board, or anything else an Accessory needs](README.md#contribute-a-board-or-anything-else-an-accessory-needs)
+covers the rest; [AGENTS.md](AGENTS.md) holds the conventions and [GLOSSARY.md](GLOSSARY.md) the words.
 
 ## Where a number comes from
 
@@ -21,6 +22,6 @@ export. The pull request is then closed with a link to that export.
 
 ## Licence
 
-By contributing you agree your work is licensed as the folder it lands in is: CERN-OHL-W-2.0 for the Parts, the
+By contributing you agree your work is licensed as the folder it lands in is: CERN-OHL-W-2.0 for the designs, the
 Measurements and the docs, MPL-2.0 for the tooling under `tools/part` and `tools/gltf`. See the README's
 [Licence](README.md#licence) section.

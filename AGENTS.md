@@ -1,6 +1,6 @@
 # Working here
 
-Read `GLOSSARY.md` first; use its words (Accessory, Part, Measurement, not determined, Draft, Wing, Section, Clip, Coupon).
+Read `GLOSSARY.md` first; use its words (Accessory, Part, Board, Measurement, not determined, Draft, Wing, Section, Clip, Coupon).
 
 ## Rules
 

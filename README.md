@@ -1,7 +1,9 @@
 # Ice Cold MasterHub accessories
 
-Ice Cold's printable accessories for Cooler Master's MasterHub, which you make yourself: pieces that continue the
-Base's face, clips, and the test pieces (Coupons) used to settle how they fit.
+Ice Cold's accessories for Cooler Master's MasterHub: things you make yourself to use with one. Everything needed to
+make an Accessory belongs here: printed Parts, circuit boards and their enclosures, pictures and build notes. So far it
+holds printed Parts only: pieces that continue the Base's face, clips, and the test pieces (Coupons) used to settle how
+they fit.
 
 Ice Cold is an unofficial project. It is not made, endorsed or supported by Cooler Master, and it contains no vendor
 logo, artwork or CAD. Every Part is drawn from the Measurements in `docs/measurements.md`, never from a vendor's
@@ -135,6 +137,23 @@ it builds. A new Part comes with a test file of its own in `parts/tests/`. Every
 prints without supports, and none needs a magnet. Read `AGENTS.md` for the conventions and `GLOSSARY.md` for the
 words.
 
+## Contribute a Board, or anything else an Accessory needs
+
+An Accessory may be more than printed Parts: a unit of your own that snaps onto a Pad as a Module does (a breakout of
+its USB port, say), with a Board, an enclosure, pictures and the notes to build it. All of that belongs here. None is
+here yet, so the layout of such a folder is not settled: open an issue before you send one, and the first will settle
+it. What already holds:
+
+- Send the files a person changes, not only what is made from them: the KiCad project with its schematic and layout,
+  not only Gerbers or a PDF; an enclosure as a Part.
+- Say what it connects to and what it draws. Nothing here states the electrical limits of a Pad yet, so nothing here
+  can tell you a Board is safe for a Base: a Board on a Pad can damage the Base, the Board, or what is plugged into
+  either, and whoever builds one does so at their own risk.
+- The rules of [CONTRIBUTING.md](CONTRIBUTING.md) hold as for a Part: nothing from a vendor's files, and a dimension
+  of the real MasterHub is a Measurement.
+- Its firmware, where it has any, belongs in `icecold-masterhub-firmware`, and what a computer needs to drive it in
+  `icecold-masterhub`.
+
 The pre-commit hook in `tools/hooks` checks every tracked file against a list of private words that is not published.
 Where you have the list, turn the hook on with `git config core.hooksPath tools/hooks`: it refuses a commit while the
 list is missing. The test run skips the check where the list is absent.
@@ -146,13 +165,13 @@ are in [`LICENSES/`](LICENSES/).
 
 | What | Where | Licence |
 |---|---|---|
-| The Parts, the Measurements, and the docs about them | `parts/`, `hub/`, `docs/`, `tests/`, and the rest | [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt) |
+| The designs (Parts, Boards and whatever else an Accessory is made from), the Measurements, and the docs about them | `parts/`, `hub/`, `docs/`, `tests/`, and the rest | [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt) |
 | The tooling that builds and checks a Part | `tools/part/`, `tools/gltf/` | [MPL-2.0](LICENSES/MPL-2.0.txt) |
 
-- **CERN-OHL-W-2.0** is a licence for hardware designs. Make, sell and change these Parts freely, and tell whoever gets one where its
+- **CERN-OHL-W-2.0** is a licence for hardware designs. Make, sell and change these designs freely, and tell whoever gets one where its
   design files are (the source location below). If you pass on a
   changed design, or things made from it, share the changed design files under the same licence. What you design
-  around a Part stays yours.
+  around one stays yours.
 - **MPL-2.0** is its like for software: if you pass on a changed version of a tooling file, share that file's changes.
 
 Source location: <https://github.com/travispulley/icecold-masterhub-accessories>

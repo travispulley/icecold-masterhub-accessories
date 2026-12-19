@@ -1,4 +1,4 @@
-# MasterHub accessories
+# Ice Cold MasterHub accessories
 
 Printable accessories you make yourself for Cooler Master's MasterHub: pieces that continue the Base's face, clips,
 and the test pieces (Coupons) used to settle how they fit.

@@ -164,8 +164,9 @@ it. What already holds:
   either, and whoever builds one does so at their own risk.
 - The rules of [CONTRIBUTING.md](CONTRIBUTING.md) hold as for a Part: nothing from a vendor's files, and a dimension
   of the real MasterHub is a Measurement.
-- Its firmware, where it has any, belongs in `icecold-masterhub-firmware`, and what a computer needs to drive it in
-  `icecold-masterhub`.
+- Its firmware, where it has any, belongs in
+  [`icecold-masterhub-firmware`](https://github.com/travispulley/icecold-masterhub-firmware), and what a computer needs to drive it in
+  [`icecold-masterhub`](https://github.com/travispulley/icecold-masterhub).
 
 The pre-commit hook in `tools/hooks` checks every tracked file against a list of private words that is not published.
 Where you have the list, turn the hook on with `git config core.hooksPath tools/hooks`: it refuses a commit while the
@@ -174,7 +175,7 @@ list is missing. The test run skips the check where the list is absent.
 ## Licence
 
 Copyright 2026 Travis Pulley. Two licences, by folder; [`REUSE.toml`](REUSE.toml) states them exactly and both texts
-are in [`LICENSES/`](LICENSES/).
+are in [`LICENSES/`](LICENSES/). The top-level [`LICENSE`](LICENSE) is a copy of the first, the one most of the repo is under.
 
 | What | Where | Licence |
 |---|---|---|
